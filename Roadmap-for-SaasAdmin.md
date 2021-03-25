@@ -3,7 +3,8 @@
 1. UI to display instances
 
 1. REST API to add customers
-1. REST API to deliver HTML for WordPress plugin
 1. UI to display customers
+
+1. REST API to deliver HTML for WordPress plugin
 
 1. Support for paid plans
