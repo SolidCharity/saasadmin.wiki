@@ -9,3 +9,4 @@
 
 1. Support for paid plans
 1. Download SEPA Direct Debit file
+1. Integration with electronic payment services
