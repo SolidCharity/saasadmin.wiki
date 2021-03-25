@@ -8,9 +8,9 @@ We have these actors:
 
 The project consists of these parts:
 
-* Django App
-  * provides UI for the administration and the accounting, used by System Administrator and Accountant
-  * provides REST API for other clients (see below)
+* Django Apps
+  * backend: provides UI for the administration and the accounting, used by System Administrator and Accountant
+  * api: provides REST API for other clients (see below)
 * Python scripts, command line
   * add new instances to the system, using the REST API of SaasAdmin
   * used by the System Sdministrator
