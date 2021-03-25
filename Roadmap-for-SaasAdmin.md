@@ -8,3 +8,4 @@
 1. REST API to deliver HTML for WordPress plugin
 
 1. Support for paid plans
+1. Download SEPA Direct Debit file
