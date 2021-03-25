@@ -23,8 +23,8 @@ The project consists of these parts:
 
 Basic functionality:
 
-* System Administrator add instances via the command line
+* System Administrator adds instances via the command line
 * Customer signs up on the WordPress web page, and starts with the free plan
-* Users get automatically created, and the links to set the initial password are sent to the users.
+  * Users get automatically created, and the links to set the initial password are sent to the users.
 * Customer can add the payment details, and upgrade the plan.
-* Accountant can create the SEPA file for Direct Debit of the paid plans.
+* Accountant creates the SEPA file for Direct Debit of the paid plans.
