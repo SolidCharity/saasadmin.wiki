@@ -10,11 +10,11 @@ The project consists of these parts:
 
 * Django Apps
   * backend: provides UI for the administration and the accounting, used by System Administrator and Accountant
-  * api: provides REST API for other clients (see below)
+  * api: provides REST API for Python scripts and WordPress plugin (see below)
 * Python scripts, command line
   * add new instances to the system, using the REST API of SaasAdmin
   * used by the System Sdministrator
-* WordPress Plugin
+* WordPress plugin
   * using the REST API of SaasAdmin
   * the website (eg. www.openpetra.com) is a WordPress site
   * this offers self-sign up to customers
