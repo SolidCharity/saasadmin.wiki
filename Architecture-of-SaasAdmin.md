@@ -1,0 +1,30 @@
+We have these actors:
+
+* System Administrator: sets up instances
+* Accountant: checks payments
+* Customer: uses free or paid plans, reserves instances
+* User: uses instances. One customer can have multiple users.
+
+
+The project consists of these parts:
+
+* Django App
+  * provides UI for the administration and the accounting, used by System Administrator and Accountant
+  * provides REST API for other clients (see below)
+* Python scripts, command line
+  * add new instances to the system, using the REST API of SaasAdmin
+  * used by the System Sdministrator
+* WordPress Plugin
+  * using the REST API of SaasAdmin
+  * the website (eg. www.openpetra.com) is a WordPress site
+  * this offers self-sign up to customers
+  * this offers selection of plans for the customer, and maintaining their payment details
+
+
+Basic functionality:
+
+* System Administrator add instances via the command line
+* Customer signs up on the WordPress web page, and starts with the free plan
+* Users get automatically created, and the links to set the initial password are sent to the users.
+* Customer can add the payment details, and upgrade the plan.
+* Accountant can create the SEPA file for Direct Debit of the paid plans.
