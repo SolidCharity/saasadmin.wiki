@@ -1,3 +1,5 @@
+1. Maintain plans in the UI (create, update, delete)
+
 1. Python script to add instances
 1. REST API to add instances
 1. UI to display instances
