@@ -1,6 +1,6 @@
 We have these actors:
 
-* System Administrator: sets up instances
+* System Administrator: sets up instances and plans
 * Accountant: checks payments
 * Customer: uses free or paid plans, reserves instances
 * User: uses instances. One customer can have multiple users.
