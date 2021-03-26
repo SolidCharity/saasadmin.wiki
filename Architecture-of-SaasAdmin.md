@@ -1,7 +1,7 @@
 We have these actors:
 
-* System Administrator: sets up instances and plans
-* Accountant: checks payments
+* System Administrator: sets up instances
+* Accountant: adds plans, checks payments
 * Customer: uses free or paid plans, reserves instances
 * User: uses instances. One customer can have multiple users.
 
@@ -24,6 +24,7 @@ The project consists of these parts:
 Basic functionality:
 
 * System Administrator adds instances via the command line
+* Accountant adds plans in the backend UI
 * Customer signs up on the WordPress web page, and starts with the free plan
   * Users get automatically created, and the links to set the initial password are sent to the users.
 * Customer can add the payment details, and upgrade the plan.
