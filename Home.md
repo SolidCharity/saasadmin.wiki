@@ -7,3 +7,4 @@ For development documentation:
 
 * [[Architecture of SaasAdmin]]
 * [[Roadmap for SaasAdmin]]
+* [[Data Model for SaasAdmin]]
