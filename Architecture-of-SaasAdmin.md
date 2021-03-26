@@ -28,4 +28,5 @@ Basic functionality:
 * Customer signs up on the WordPress web page, and starts with the free plan
   * Users get automatically created, and the links to set the initial password are sent to the users.
 * Customer can add the payment details, and upgrade the plan.
+* The hosted application checks the current plan, and enables features accordingly
 * Accountant creates the SEPA file for Direct Debit of the paid plans.
