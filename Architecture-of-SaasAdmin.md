@@ -13,7 +13,7 @@ The project consists of these parts:
   * api: provides REST API for Python scripts and WordPress plugin (see below)
 * Python scripts, command line
   * add new instances to the system, using the REST API of SaasAdmin
-  * used by the System Sdministrator
+  * used by the System Administrator
 * WordPress plugin
   * using the REST API of SaasAdmin
   * the website (eg. www.openpetra.com) is a WordPress site
