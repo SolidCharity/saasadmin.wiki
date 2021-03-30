@@ -42,7 +42,7 @@ classes:
 * Contract (linking Customer, Plan and Instance)
   * Id
   * planID: link to Plan
-  * customerID: link to Plan
+  * customerID: link to Customer
   * instanceID: link to Instance
   * startDate: DateTime
   * endDate: DateTime, can be empty
