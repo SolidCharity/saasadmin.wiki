@@ -10,6 +10,7 @@ The project consists of these parts:
 
 * Django Apps
   * backend: provides UI for the administration and the accounting, used by System Administrator and Accountant
+  * frontend: provides UI for the customer
   * api: provides REST API for Python scripts and WordPress plugin (see below)
 * Python scripts, command line
   * add new instances to the system, using the REST API of SaasAdmin
