@@ -10,6 +10,6 @@
 1. TODO Frontend: UI for customer
 1. TODO WordPress plugin for the customer to self-manage his account; connected via API
 
-1. Support for paid plans
-1. Download SEPA Direct Debit file
-1. Integration with electronic payment services
+1. TODO Support for paid plans
+1. TODO Download SEPA Direct Debit file
+1. TODO Integration with electronic payment services
